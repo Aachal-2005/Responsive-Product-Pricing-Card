@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pricing Plans | Aachal Dane</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <p class="eyebrow">SIMPLE, TRANSPARENT PRICING</p>
+    <h1>Choose Your Perfect Plan</h1>
+    <p>Simple pricing. Powerful features. Grow with us!</p>
+  </header>
+
+  <main class="pricing-section">
+    <div class="billing-toggle" aria-label="Billing period">
+      <button id="monthlyBtn" class="active" type="button">Monthly</button>
+      <button id="yearlyBtn" type="button">Yearly <span>Save 20%</span></button>
+    </div>
+
+    <div class="pricing-container">
+      <article class="pricing-card">
+        <h2>Starter</h2>
+        <p class="description">Perfect for beginners</p>
+        <p class="price" data-monthly="199" data-yearly="1910">₹199 <small>/month</small></p>
+        <ul>
+          <li>Basic dashboard</li>
+          <li>5 projects</li>
+          <li>Email support</li>
+          <li>Basic analytics</li>
+          <li>1 user account</li>
+        </ul>
+        <button class="plan-btn" type="button" onclick="selectPlan('Starter')">Get Started</button>
+      </article>
+
+      <article class="pricing-card popular">
+        <span class="popular-label">Most Popular</span>
+        <h2>Pro</h2>
+        <p class="description">For growing businesses</p>
+        <p class="price" data-monthly="499" data-yearly="4790">₹499 <small>/month</small></p>
+        <ul>
+          <li>Advanced dashboard</li>
+          <li>Unlimited projects</li>
+          <li>Priority support</li>
+          <li>Advanced analytics</li>
+          <li>5 user accounts</li>
+        </ul>
+        <button class="plan-btn" type="button" onclick="selectPlan('Pro')">Choose Pro</button>
+      </article>
+
+      <article class="pricing-card">
+        <h2>Team</h2>
+        <p class="description">For professional teams</p>
+        <p class="price" data-monthly="999" data-yearly="9590">₹999 <small>/month</small></p>
+        <ul>
+          <li>Premium dashboard</li>
+          <li>Unlimited projects</li>
+          <li>24/7 support</li>
+          <li>Custom analytics</li>
+          <li>Unlimited users</li>
+        </ul>
+        <button class="plan-btn" type="button" onclick="selectPlan('Team')">Choose Team</button>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2026 Aachal Dane | Responsive Product Pricing Cards</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
